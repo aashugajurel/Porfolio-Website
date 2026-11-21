@@ -1,11 +1,10 @@
-// ✏️ Edit ONLY this file to make the site yours. Replace every TODO.
 
 export const profile = {
   name: "Aasish Gajurel", // TODO
   role: "BSc CSIT student, Asian School of Management & Technology,Tribhuvan University",
   location: "Kathmandu, Nepal",
   statement:
-    "I write code, build useful things, and share what I learn along the way.",
+    "BSc.CSIT student building practical web applications & exploring backend engineering. ",
   intro:
     "Fifth-semester BSc CSIT student. I like backend logic and clean interfaces equally.",
   about:
@@ -13,12 +12,12 @@ export const profile = {
   status: "available", // "available" = green, "busy" = yellow (working elsewhere), "away" = red
   facebook: "https://facebook.com/aasish.gajurel.2006",
   web3formsKey: "YOUR_ACCESS_KEY",
-  learning: ["Python", "Docker", "System design basics"], // TODO
-  email: "aasishgajurel662@example.com", // TODO
-  github: "https://github.com/aashugajurel", // TODO
-  linkedin: "https://linkedin.com/in/your-username", // TODO
-  resume: "/resume.pdf", // replace public/resume.pdf with yours
-  updated: "2026-11-20", // change when you update content
+  learning: ["Python", "Docker", "System design basics"],
+  email: "aasishgajurel662@example.com", 
+  github: "https://github.com/aashugajurel", 
+  linkedin: "https://www.linkedin.com/in/aasishgajurel2006/", 
+  resume: "/resume.pdf", 
+  updated: "2026-11-20", 
 };
 
 export const projects = [
@@ -26,7 +25,7 @@ export const projects = [
     title: "Safe-Her",
     meta: "React · 2026",
     summary:
-      "SafeHer is a women centric ride-sharing platform focused on safe and comfortable travel.", // TODO
+      "SafeHer is a women centric ride-sharing platform focused on safe and comfortable travel.", 
     problem:
       "Women face safety concerns, harassment risks, and discomfort when riding with unknown male drivers.",
     built:
@@ -67,7 +66,7 @@ export const notes = [
   {
     title: "Why my useEffect ran twice",
     meta: "React · Nov 2026",
-    summary: "A bug that only existed in development.", // TODO
+    summary: "A bug that only existed in development.", 
     problem: "A fetch fired two times on every page load.",
     cause:
       "React 18 Strict Mode mounts components twice in development on purpose.",
@@ -95,7 +94,7 @@ export const education = [
     when: "2022 – 2024",
     what: "+2 Science , National Examination Board",
     where: "National School of Sciences Secondary School(NIST)",
-  }, // TODO
+  }, 
 ];
 
 export const skills = [
@@ -109,6 +108,6 @@ export const skills = [
   },
   {
     group: "Learning now",
-    items: ["Python", "System Analysis & Design basics", "php"],
+    items: ["Python", "System Analysis & Design basics", "PHP"],
   },
 ];

@@ -27,14 +27,18 @@ export default function Footer() {
         <h2>Contact me</h2>
         <Status />
         <Socials />
-        <ContactDialog />
-        <a className="btn btn-ghost" href={profile.resume} download>
-          Download resume
-        </a>
+
+        <div className="contact-actions">
+          <ContactDialog />
+
+          <a className="btn btn-ghost" href={profile.resume} download>
+            Download resume
+          </a>
+        </div>
       </section>
 
       <p className="legal">
-        © {new Date().getFullYear()} {profile.name} · Last updated : {" "}
+        © {new Date().getFullYear()} {profile.name} · Last updated :{" "}
         {fmt(profile.updated)}
       </p>
     </footer>

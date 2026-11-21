@@ -1,10 +1,9 @@
 import { useRef, useState } from "react";
 import { profile } from "../data.js";
 
-// Button + popup form. Messages are emailed to you through Web3Forms (free).
 export default function ContactDialog() {
   const dlg = useRef(null);
-  const [state, setState] = useState("idle"); // idle | sending | sent | error
+  const [state, setState] = useState("idle"); 
 
   const open = () => { setState("idle"); dlg.current.showModal(); };
   const close = () => dlg.current.close();

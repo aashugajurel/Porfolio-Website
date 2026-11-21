@@ -1,6 +1,5 @@
 import { useState } from "react";
 
-// Shared by Projects and Notes. items: [{ title, meta, summary, rows: [[label, text]], links }]
 export default function Accordion({ items, prefix, numbered }) {
   const [open, setOpen] = useState(0);
   return (
