@@ -1,6 +1,6 @@
 
 export const profile = {
-  name: "Aasish Gajurel", // TODO
+  name: "Aasish Gajurel", 
   role: "BSc CSIT student, Asian School of Management & Technology,Tribhuvan University",
   location: "Kathmandu, Nepal",
   statement:
@@ -108,6 +108,6 @@ export const skills = [
   },
   {
     group: "Learning now",
-    items: ["Python", "System Analysis & Design basics", "PHP"],
+    items: ["Python", "System Analysis & Design ", "PHP"],
   },
 ];
