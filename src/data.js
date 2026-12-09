@@ -12,11 +12,11 @@ export const profile = {
   status: "available", // "available" = green, "busy" = yellow (working elsewhere), "away" = red
   facebook: "https://facebook.com/aasish.gajurel.2006",
   web3formsKey: "YOUR_ACCESS_KEY",
-  learning: ["Python", "Docker", "System design basics"],
-  email: "aasishgajurel662@example.com", 
+  learning: ["Python", "Docker", "System Design"],
+  email: "aasishgajurel662@gmail.com", 
   github: "https://github.com/aashugajurel", 
   linkedin: "https://www.linkedin.com/in/aasishgajurel2006/", 
-  resume: "/resume.pdf", 
+  resume: "/aasishgajurel_resume.pdf", 
   updated: "2026-11-20", 
 };
 
@@ -88,12 +88,13 @@ export const education = [
   {
     when: "2024 – present",
     what: "BSc CSIT, Tribhuvan University",
-    where: "Asian School of Management & Technology, Nepal",
+    where: "Asian School of Management and Technology (ASMT); Gongaabu, Kathmandu",
+    
   },
   {
     when: "2022 – 2024",
     what: "+2 Science , National Examination Board",
-    where: "National School of Sciences Secondary School(NIST)",
+    where: "National School of Sciences Secondary School (NIST); Lainchaur, Kathmandu",
   }, 
 ];
 
