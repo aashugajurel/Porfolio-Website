@@ -1022,8 +1022,98 @@ dialog::backdrop {
     display: grid;
   }
 
+  .scrim {
+    backdrop-filter: blur(3px);
+    transition: .3s ease;
+  }
+
   .menu {
     top: 3.85rem;
+    bottom: auto;
+    width: min(18rem, 85vw);
+    max-height: calc(100dvh - 3.85rem);
+    justify-content: flex-start;
+    padding: .75rem 1rem calc(1.25rem + env(safe-area-inset-bottom, 0px));
+    gap: .75rem;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    border-bottom: 1px solid var(--border);
+    border-radius: 0 0 0 16px;
+    box-shadow: -12px 16px 32px rgba(0, 0, 0, .28);
+    transition: transform .3s cubic-bezier(.4, 0, .2, 1), visibility 0s .3s;
+  }
+
+  .menu.is-open {
+    transition: transform .3s cubic-bezier(.4, 0, .2, 1);
+  }
+
+  .menu ul {
+    align-items: stretch;
+    gap: .125rem;
+  }
+
+  .menu li a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: .5rem 1rem;
+    font-size: .92rem;
+    border-radius: 8px;
+  }
+
+  .menu li a:active,
+  .menu li a[aria-current] {
+    background: var(--bg-elevated);
+    color: var(--ink);
+  }
+
+  .menu-foot {
+    padding-top: 1rem;
+    gap: .75rem;
+  }
+
+  .menu-foot .status {
+    font-size: .78rem;
+    line-height: 1.4;
+  }
+
+  .menu-foot p {
+    gap: .5rem;
+  }
+
+  .menu-foot p a {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    padding: 0;
+    color: var(--ink-soft);
+    background: transparent;
+    border-color: transparent;
+    border-radius: 50%;
+  }
+
+  .menu-foot p a:hover,
+  .menu-foot p a:active {
+    color: var(--ink);
+    background: var(--bg-elevated);
+    border-color: transparent;
+  }
+
+  .menu-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .5rem;
+    width: 100%;
+  }
+
+  .menu-actions .btn {
+    min-height: 2.75rem;
+    margin: 0;
+    padding: 0 .4rem;
+    font-size: .8rem;
+    white-space: nowrap;
   }
 }
 
