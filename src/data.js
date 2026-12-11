@@ -11,7 +11,7 @@ export const profile = {
     "Building web apps between classes at ASMT and documenting what breaks. Ready to bring curiosity and clean code to a software engineering internship.",
   status: "available", // "available" = green, "busy" = yellow (working elsewhere), "away" = red
   facebook: "https://facebook.com/aasish.gajurel.2006",
-  web3formsKey: "YOUR_ACCESS_KEY",
+  web3formsKey: "9fc90ac1-5245-4c51-921e-6ed948f3a19d",
   learning: ["Python", "Docker", "System Design"],
   email: "aasishgajurel662@gmail.com", 
   github: "https://github.com/aashugajurel", 
