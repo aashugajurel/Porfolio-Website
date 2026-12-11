@@ -1016,6 +1016,7 @@ dialog::backdrop {
   }
 
   .menu ul {
+    margin-top: auto;
     align-items: stretch;
     gap: .125rem;
   }
